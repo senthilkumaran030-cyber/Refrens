@@ -1,0 +1,6 @@
+{
+  "name": "Refrens — Online Quotation Generator & Business Platform",
+  "description": "Create professional quotations, manage customers, calculate GST taxes, and convert approved quotes into invoices with Refrens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
